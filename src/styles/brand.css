@@ -1,0 +1,123 @@
+/* ============================================================
+   ATLAS EDUCACIONAL — Identidad visual
+   Fuente de verdad: Manual de Marca (00–05)
+   Azul institucional #122747 · Gris #2c2c2c · Negro #000000
+   Tipografías declaradas: Effra (títulos/UI) y Farnham (cuerpo).
+   En este equipo no están instaladas: se usan alternativas locales
+   (URW Gothic / Bitstream Charter) y luego fallbacks del sistema.
+   ============================================================ */
+
+:root {
+  --atlas-navy: #122747;
+  --atlas-navy-deep: #0b1930;
+  --atlas-navy-soft: rgba(18, 39, 71, 0.08);
+  --atlas-navy-line: rgba(18, 39, 71, 0.22);
+  --atlas-navy-line-strong: rgba(18, 39, 71, 0.42);
+  --atlas-gray: #2c2c2c;
+  --atlas-gray-soft: rgba(44, 44, 44, 0.72);
+  --atlas-black: #000000;
+  --atlas-white: #ffffff;
+  --atlas-paper: #f4f3ef;
+  --atlas-paper-deep: #e9e7e0;
+  --atlas-line: rgba(18, 39, 71, 0.18);
+  --atlas-ok: #1d6b4a;
+  --atlas-ok-soft: rgba(29, 107, 74, 0.1);
+  --atlas-bad: #9b2c2c;
+  --atlas-bad-soft: rgba(155, 44, 44, 0.09);
+  --atlas-warn: #8a5a12;
+  --atlas-warn-soft: rgba(138, 90, 18, 0.1);
+
+  --font-display: "Effra", "URW Gothic", "Century Gothic", "DejaVu Sans", Arial, sans-serif;
+  --font-body: "Farnham", "Bitstream Charter", Georgia, "Liberation Serif", serif;
+  --font-ui: var(--font-display);
+  --font-mono: "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace;
+
+  /* 1u = 1% del ancho útil del escenario 16:9 */
+  --u: min(1vw, 1.7778vh);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--atlas-navy);
+  background: var(--atlas-white);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--atlas-navy);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--atlas-navy);
+  color: var(--atlas-white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--atlas-navy);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

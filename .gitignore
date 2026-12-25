@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Build de producción (Vercel lo genera en cada deploy)
+dist/
+
+# Variables de entorno y secretos (este proyecto no usa ninguna, se previene por si acaso)
+.env
+.env.*
+!.env.example
+
+# Metadatos locales de Vercel / CLI
+.vercel/
+
+# Logs y archivos temporales del sistema
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
